@@ -4,6 +4,9 @@
 
 一个用单个 HTML 文件承载的办公套件：文字、表格、演示、PDF、图片、视频、思维导图、流程图、格式转换、工具箱。约 72 MB，双击即开，无需安装、无需服务端。
 
+> **在线版**：[hi1781.github.io/fangcun](https://hi1781.github.io/fangcun/) —— 直接打开就能用（首屏 73 MB，网络快时一两分钟加载完；弱网建议本地构建）。
+> **源码**：[github.com/Hi1781/fangcun](https://github.com/Hi1781/fangcun) · **许可**：AGPL-3.0
+
 ![首页](docs/screenshots/home.png)
 
 ---
