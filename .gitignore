@@ -1,0 +1,16 @@
+# 构建产物
+方寸.html
+WPS网页版.html
+*.html.bak
+
+# 依赖与临时
+node_modules/
+vendor/
+testdata/
+.DS_Store
+*.log
+__pycache__/
+
+# 编辑器
+.vscode/
+.idea/
