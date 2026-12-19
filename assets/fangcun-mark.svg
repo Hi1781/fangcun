@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-label="方寸">
-  <title>方寸 FANG CUN</title>
-  <rect x="6" y="6" width="52" height="52" rx="13" fill="#C2542F"/>
-  <path d="M20.5 19 H46.5 V26 H27.5 V28 H41.5 V35 H27.5 V45 H20.5 Z" fill="#FBF6EC"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="方寸"><path d="M164,128 H722 A36,36 0 0 1 758,164 V283 A36,36 0 0 1 722,319 H338 A18,18 0 0 0 320,337 V632 A18,18 0 0 0 338,650 H356 A18,18 0 0 0 374,632 V410 A36,36 0 0 1 410,374 H529 A36,36 0 0 1 565,410 V805 A36,36 0 0 1 529,841 H164 A36,36 0 0 1 128,805 V164 A36,36 0 0 1 164,128 Z" fill="#1C1B18"/><rect x="650" y="650" width="245" height="245" rx="40" fill="#C2542F"/></svg>

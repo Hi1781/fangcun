@@ -1,4 +1,6 @@
-# 方寸 · FANG CUN
+<p align="center"><img src="assets/fangcun-mark.svg" width="96" alt="方寸"></p>
+
+<h1 align="center">方寸 · FANG CUN</h1>
 
 **十种工具，一个离线工作台。** 打开本地文件，或从空白开始。所有处理都在你的浏览器里完成——不联网也能用，文件不上传。
 

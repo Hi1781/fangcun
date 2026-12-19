@@ -56,7 +56,7 @@ svg.ic{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.65;st
 /* ============ 标题栏（深墨） ============ */
 #titlebar{height:42px;flex:none;background:var(--chrome);color:var(--chrome-ink);display:flex;align-items:center;gap:8px;padding:0 10px 0 14px;user-select:none;border-bottom:1px solid #0F0E0C}
 .brand{display:flex;align-items:center;gap:9px;padding:4px 10px 4px 2px;border-radius:8px;cursor:pointer;flex:none;transition:background-color .16s}
-.logo{width:24px;height:24px;flex:none;display:grid;place-items:center;color:#F3EFE6}
+.logo{width:32px;height:32px;flex:none;display:grid;place-items:center;color:#F3EFE6}
 .logo svg{display:block}
 .brand-name{font-size:13px;font-weight:600;letter-spacing:.06em;white-space:nowrap;color:var(--chrome-ink)}
 #docTabs{display:flex;align-items:flex-end;gap:3px;height:100%;padding-top:8px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
@@ -589,8 +589,8 @@ body[data-mod="slide"] .rib-sel{width:54px!important;padding-left:4px;padding-ri
 
 /* ============ 品牌标识 · 启动页 ============ */
 :root{--sans:"FZ Sans","Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;--serif:"FZ Serif","Noto Serif CJK SC","Noto Serif SC","Songti SC",STSong,SimSun,Georgia,serif}
-.logo{background:transparent!important;box-shadow:none!important;padding:0;width:26px;height:26px;display:grid;place-items:center}
-.logo svg{display:block;width:26px;height:26px;filter:drop-shadow(0 1px 1px rgba(0,0,0,.35))}
+.logo{background:transparent!important;box-shadow:none!important;padding:0;width:32px;height:32px;display:grid;place-items:center}
+.logo svg{display:block;width:32px;height:32px;filter:drop-shadow(0 1px 1px rgba(0,0,0,.35))}
 #splash{position:fixed;inset:0;z-index:9999;background:radial-gradient(1200px 700px at 50% 38%,#FBF8F1 0%,#F1ECE1 62%,#E8E1D3 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;transition:opacity .42s var(--ease),visibility .42s;overflow:hidden}
 #splash::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(28,27,24,.06) .7px,transparent .8px);background-size:22px 22px;opacity:.6}
 #splash.out{opacity:0;visibility:hidden}

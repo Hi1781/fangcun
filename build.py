@@ -29,7 +29,7 @@ parts = []
 parts.append("<!DOCTYPE html>\n<html lang='zh-CN'><head><meta charset='utf-8'>")
 parts.append("<meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=overlays-content'>")
 parts.append("<meta name='theme-color' content='#1B1A17'>")
-parts.append("<link rel='icon' href=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M6%206%20H58%20V38%20H38%20V58%20H6%20Z' fill='%231B1A17'/%3E%3Crect%20x='40'%20y='40'%20width='16'%20height='16'%20fill='%23C2542F'/%3E%3C/svg%3E\">")
+parts.append("<link rel='icon' href=\"data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%231C1B18%27%2F%3E%3Cg%20transform%3D%27translate%286.4%2C6.4%29%20scale%280.05%29%27%3E%3Cpath%20d%3D%27M164%2C128%20H722%20A36%2C36%200%200%201%20758%2C164%20V283%20A36%2C36%200%200%201%20722%2C319%20H336%20A16%2C16%200%200%200%20320%2C335%20V634%20A16%2C16%200%200%200%20336%2C650%20H408%20A16%2C16%200%200%200%20424%2C634%20V410%20A36%2C36%200%200%201%20460%2C374%20H529%20A36%2C36%200%200%201%20565%2C410%20V805%20A36%2C36%200%200%201%20529%2C841%20H164%20A36%2C36%200%200%201%20128%2C805%20V164%20A36%2C36%200%200%201%20164%2C128%20Z%27%20fill%3D%27%23F3EEE3%27%2F%3E%3Crect%20x%3D%27650%27%20y%3D%27650%27%20width%3D%27245%27%20height%3D%27245%27%20rx%3D%2740%27%20fill%3D%27%23C2542F%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E\">")
 FONTS = [("FZ Sans", 400, "fonts/noto-sans-sc.woff2"), ("FZ Serif", 400, "fonts/noto-serif-sc.woff2"), ("FZ Kai", 400, "fonts/kai.woff2"), ("FZ FangSong", 400, "fonts/fangsong.woff2")]
 ff = []
 for fam, wt, fp in FONTS:
