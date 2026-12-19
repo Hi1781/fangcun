@@ -1,0 +1,54 @@
+name: 构建并部署到 GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['docs/**', '**.md']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 打包单文件
+        run: |
+          mkdir -p dist
+          python3 build.py --out dist/index.html
+          cp sw.js dist/sw.js
+
+      - name: 生成 404（单文件应用，回落到首页）
+        run: |
+          printf '%s' '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./"><title>方寸</title>' > dist/404.html
+
+      - name: 体积检查
+        run: du -h dist/index.html
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
